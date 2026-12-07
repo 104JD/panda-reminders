@@ -29,5 +29,14 @@
   "daily": true,
   "hindi": false,
   "tell": true
+ },
+ {
+  "key": "meds",
+  "time": "15:00",
+  "title": "Meds",
+  "line": "Time for your meds!",
+  "daily": true,
+  "hindi": false,
+  "tell": true
  }
 ]
