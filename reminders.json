@@ -1,4 +1,33 @@
 [
- {"key": "bath", "time": "06:45", "title": "Bath time", "line": "Go for bathing, it's time now! Late will cost 80 rupees.", "daily": true, "hindi": false, "tell": true},
- {"key": "leave", "time": "07:15", "title": "Leave now", "line": "Go! Everything else can be done when you reach office.", "daily": true, "hindi": false, "tell": true}
+ {
+  "key": "headwash",
+  "time": "06:30",
+  "days": [
+   "mon",
+   "fri"
+  ],
+  "title": "Head wash",
+  "line": "Head wash day today! Go wash your hair.",
+  "daily": true,
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "bath",
+  "time": "06:45",
+  "title": "Bath time",
+  "line": "Go for bathing, it's time now! Late will cost 80 rupees.",
+  "daily": true,
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "leave",
+  "time": "07:15",
+  "title": "Leave now",
+  "line": "Go! Everything else can be done when you reach office.",
+  "daily": true,
+  "hindi": false,
+  "tell": true
+ }
 ]
