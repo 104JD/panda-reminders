@@ -38,5 +38,55 @@
   "daily": true,
   "hindi": false,
   "tell": true
+ },
+ {
+  "key": "cls-1211-yn401",
+  "time": "08:50",
+  "title": "9:00 YN401MA · Chem Coord L4/4",
+  "line": "YN401MA class at 9! Chemical Coordination lecture 4 of 4, last one. Take L3 doubts first, then give PYQ and Sheet.",
+  "daily": false,
+  "date": "2026-12-11",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1211-yn501",
+  "time": "10:35",
+  "title": "10:45 YN501MA · Neural L4/4",
+  "line": "YN501MA class at 10:45! Neural Control lecture 4 of 4, last one. Give PYQ and Sheet.",
+  "daily": false,
+  "date": "2026-12-11",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1211-yn502",
+  "time": "12:20",
+  "title": "12:30 YN502MA · Neural L4/4",
+  "line": "YN502MA class at 12:30! Neural Control lecture 4 of 4, last one. Give PYQ and Sheet.",
+  "daily": false,
+  "date": "2026-12-11",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1212-lnr01wa",
+  "time": "08:50",
+  "title": "9:00 26-LNR01WA class",
+  "line": "LNR01WA class at 9! Go, go, go!",
+  "daily": false,
+  "date": "2026-12-12",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1212-fn201",
+  "time": "14:20",
+  "title": "2:30 26-FN201MA · Enzymes (last)",
+  "line": "FN201MA class at 2:30! Enzymes, the last lecture.",
+  "daily": false,
+  "date": "2026-12-12",
+  "hindi": false,
+  "tell": true
  }
 ]
