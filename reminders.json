@@ -88,5 +88,65 @@
   "date": "2026-12-12",
   "hindi": false,
   "tell": true
+ },
+ {
+  "key": "todo-1212-leave",
+  "time": "11:30",
+  "title": "Reply to leave request",
+  "line": "A student sent a leave request for today's test, stomach problem. Reply to them now!",
+  "daily": false,
+  "date": "2026-12-12",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "todo-1212-aits",
+  "time": "12:00",
+  "title": "AITS-3 paper + recording",
+  "line": "Solve the AITS-3 Zoology paper and record the solution before your 2:30 class. It must be uploaded by 5! Send feedback on any wrong question too.",
+  "daily": false,
+  "date": "2026-12-12",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "todo-1212-ptm",
+  "time": "16:20",
+  "title": "4:30 AN201EP PTM · Room 206",
+  "line": "AN201EP PTM at 4:30 till 6! Parents wait in room 202, PTM in room 206. Go now!",
+  "daily": false,
+  "date": "2026-12-12",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1214-yn301",
+  "time": "08:50",
+  "title": "9:00 YN301MA class",
+  "line": "YN301MA class at 9! Go, go, go!",
+  "daily": false,
+  "date": "2026-12-14",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1214-yn501",
+  "time": "10:35",
+  "title": "10:45 YN501MA class",
+  "line": "YN501MA class at 10:45! Don't be late!",
+  "daily": false,
+  "date": "2026-12-14",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1214-yn401",
+  "time": "12:20",
+  "title": "12:30 YN401MA class",
+  "line": "YN401MA class at 12:30! Last class of the day, come on!",
+  "daily": false,
+  "date": "2026-12-14",
+  "hindi": false,
+  "tell": true
  }
 ]
