@@ -82,8 +82,8 @@
  {
   "key": "cls-1212-fn201",
   "time": "14:20",
-  "title": "2:30 26-FN201MA · Enzymes (last)",
-  "line": "26-FN201MA class at 2:30! Enzymes, last lecture. Last one, give PYQ and Sheet.",
+  "title": "2:30 26-FN201MA · Room 303 · Enzymes (last)",
+  "line": "26-FN201MA class at 2:30 in room 303! Enzymes, last lecture. Give PYQ and Sheet.",
   "daily": false,
   "date": "2026-12-12",
   "hindi": false,
@@ -101,9 +101,9 @@
  },
  {
   "key": "todo-1212-aits",
-  "time": "12:00",
+  "time": "12:05",
   "title": "AITS-3 paper + recording",
-  "line": "Solve the AITS-3 Zoology paper and record the solution before your 2:30 class. It must be uploaded by 5! Send feedback on any wrong question too.",
+  "line": "Doubt slot is over. Now solve the AITS-3 Zoology paper and record the solution before 1:15. It must be uploaded by 5! Send feedback on any wrong question too.",
   "daily": false,
   "date": "2026-12-12",
   "hindi": false,
@@ -146,6 +146,16 @@
   "line": "YN401MA class at 12:30! Last class of the day, come on!",
   "daily": false,
   "date": "2026-12-14",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "dbt-1212-b",
+  "time": "13:05",
+  "title": "1:15 Doubt Room · till 2:00",
+  "line": "Doubt duty in the Doubt Room at 1:15 till 2! Go now.",
+  "daily": false,
+  "date": "2026-12-12",
   "hindi": false,
   "tell": true
  }
