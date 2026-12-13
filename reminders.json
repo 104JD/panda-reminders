@@ -40,26 +40,6 @@
   "tell": true
  },
  {
-  "key": "cls-1212-lnr01wa",
-  "time": "08:50",
-  "title": "9:00 26-LNR01WA class",
-  "line": "LNR01WA class at 9! Go, go, go!",
-  "daily": false,
-  "date": "2026-12-12",
-  "hindi": false,
-  "tell": true
- },
- {
-  "key": "cls-1212-fn201",
-  "time": "14:20",
-  "title": "2:30 26-FN201MA · Room 303 · Enzymes (last)",
-  "line": "26-FN201MA class at 2:30 in room 303! Enzymes, last lecture. Give PYQ and Sheet.",
-  "daily": false,
-  "date": "2026-12-12",
-  "hindi": false,
-  "tell": true
- },
- {
   "key": "todo-1212-leave",
   "time": "11:30",
   "title": "Reply to leave request",
@@ -92,8 +72,8 @@
  {
   "key": "cls-1214-yn301",
   "time": "08:50",
-  "title": "9:00 YN301MA class",
-  "line": "YN301MA class at 9! Go, go, go!",
+  "title": "9:00 YN301MA + YN302MA (merged)",
+  "line": "YN301MA and YN302MA merged class at 9:00!",
   "daily": false,
   "date": "2026-12-14",
   "hindi": false,
@@ -102,8 +82,8 @@
  {
   "key": "cls-1214-yn501",
   "time": "10:35",
-  "title": "10:45 YN501MA class",
-  "line": "YN501MA class at 10:45! Don't be late!",
+  "title": "10:45 YN501MA",
+  "line": "YN501MA class at 10:45! Take doubts first.",
   "daily": false,
   "date": "2026-12-14",
   "hindi": false,
@@ -112,8 +92,8 @@
  {
   "key": "cls-1214-yn401",
   "time": "12:20",
-  "title": "12:30 YN401MA class",
-  "line": "YN401MA class at 12:30! Last class of the day, come on!",
+  "title": "12:30 YN401MA",
+  "line": "YN401MA class at 12:30! Take doubts first.",
   "daily": false,
   "date": "2026-12-14",
   "hindi": false,
@@ -126,6 +106,16 @@
   "line": "Doubt duty in the Doubt Room at 1:15 till 2! Go now.",
   "daily": false,
   "date": "2026-12-12",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1214-an201ea",
+  "time": "16:00",
+  "title": "4:10 AN201EA",
+  "line": "AN201EA class at 4:10!",
+  "daily": false,
+  "date": "2026-12-14",
   "hindi": false,
   "tell": true
  }
