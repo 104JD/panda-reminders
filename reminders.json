@@ -118,5 +118,25 @@
   "date": "2026-12-14",
   "hindi": false,
   "tell": true
+ },
+ {
+  "key": "cls-1215-yn501ma",
+  "time": "08:50",
+  "title": "9:00 YN501MA",
+  "line": "YN501MA class at 9:00!",
+  "daily": false,
+  "date": "2026-12-15",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1215-26-fn201ma",
+  "time": "12:20",
+  "title": "12:30 26-FN201MA",
+  "line": "26-FN201MA class at 12:30!",
+  "daily": false,
+  "date": "2026-12-15",
+  "hindi": false,
+  "tell": true
  }
 ]
