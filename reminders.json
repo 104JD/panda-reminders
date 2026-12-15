@@ -70,52 +70,12 @@
   "tell": true
  },
  {
-  "key": "cls-1214-yn301",
-  "time": "08:50",
-  "title": "9:00 YN301MA + YN302MA (merged)",
-  "line": "YN301MA and YN302MA merged class at 9:00!",
-  "daily": false,
-  "date": "2026-12-14",
-  "hindi": false,
-  "tell": true
- },
- {
-  "key": "cls-1214-yn501",
-  "time": "10:35",
-  "title": "10:45 YN501MA",
-  "line": "YN501MA class at 10:45! Take doubts first.",
-  "daily": false,
-  "date": "2026-12-14",
-  "hindi": false,
-  "tell": true
- },
- {
-  "key": "cls-1214-yn401",
-  "time": "12:20",
-  "title": "12:30 YN401MA",
-  "line": "YN401MA class at 12:30! Take doubts first.",
-  "daily": false,
-  "date": "2026-12-14",
-  "hindi": false,
-  "tell": true
- },
- {
   "key": "dbt-1212-b",
   "time": "13:05",
   "title": "1:15 Doubt Room · till 2:00",
   "line": "Doubt duty in the Doubt Room at 1:15 till 2! Go now.",
   "daily": false,
   "date": "2026-12-12",
-  "hindi": false,
-  "tell": true
- },
- {
-  "key": "cls-1214-an201ea",
-  "time": "16:00",
-  "title": "4:10 AN201EA",
-  "line": "AN201EA class at 4:10!",
-  "daily": false,
-  "date": "2026-12-14",
   "hindi": false,
   "tell": true
  },
@@ -136,6 +96,36 @@
   "line": "Ma'am, your 26-FN201MA class begins at 12:30 in Room 503.",
   "daily": false,
   "date": "2026-12-15",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1216-an201ep",
+  "time": "08:50",
+  "title": "9:00 AN201EP",
+  "line": "Ma'am, your AN201EP class begins at 9:00.",
+  "daily": false,
+  "date": "2026-12-16",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1216-yn301ma",
+  "time": "10:35",
+  "title": "10:45 YN301MA + YN302MA",
+  "line": "Ma'am, your YN301MA + YN302MA class begins at 10:45.",
+  "daily": false,
+  "date": "2026-12-16",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1216-yn502ma",
+  "time": "12:20",
+  "title": "12:30 YN502MA",
+  "line": "Ma'am, your YN502MA class begins at 12:30.",
+  "daily": false,
+  "date": "2026-12-16",
   "hindi": false,
   "tell": true
  }
