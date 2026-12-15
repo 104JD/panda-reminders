@@ -122,8 +122,8 @@
  {
   "key": "cls-1215-yn501ma",
   "time": "08:50",
-  "title": "9:00 YN501MA",
-  "line": "Ma'am, your YN501MA class begins at 9:00.",
+  "title": "9:00 YN501MA · Room 405",
+  "line": "Ma'am, your YN501MA class begins at 9:00 in Room 405.",
   "daily": false,
   "date": "2026-12-15",
   "hindi": false,
@@ -132,8 +132,8 @@
  {
   "key": "cls-1215-26-fn201ma",
   "time": "12:20",
-  "title": "12:30 26-FN201MA",
-  "line": "Ma'am, your 26-FN201MA class begins at 12:30.",
+  "title": "12:30 26-FN201MA · Room 503",
+  "line": "Ma'am, your 26-FN201MA class begins at 12:30 in Room 503.",
   "daily": false,
   "date": "2026-12-15",
   "hindi": false,
