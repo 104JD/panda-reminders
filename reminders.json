@@ -7,7 +7,7 @@
    "fri"
   ],
   "title": "Head wash",
-  "line": "Head wash day today! Go wash your hair.",
+  "line": "Good morning, Ma'am. Today is head wash day.",
   "daily": true,
   "hindi": false,
   "tell": true
@@ -16,7 +16,7 @@
   "key": "bath",
   "time": "06:45",
   "title": "Bath time",
-  "line": "Go for bathing, it's time now! Late will cost 80 rupees.",
+  "line": "Ma'am, it is time for your bath. A late start will cost 80 rupees.",
   "daily": true,
   "hindi": false,
   "tell": true
@@ -25,7 +25,7 @@
   "key": "leave",
   "time": "07:15",
   "title": "Leave now",
-  "line": "Go! Everything else can be done when you reach office.",
+  "line": "Ma'am, it is time to leave. The rest can be done at the office.",
   "daily": true,
   "hindi": false,
   "tell": true
@@ -34,7 +34,7 @@
   "key": "meds",
   "time": "15:00",
   "title": "Meds",
-  "line": "Time for your meds!",
+  "line": "Ma'am, it is time for your medicines.",
   "daily": true,
   "hindi": false,
   "tell": true
@@ -123,7 +123,7 @@
   "key": "cls-1215-yn501ma",
   "time": "08:50",
   "title": "9:00 YN501MA",
-  "line": "YN501MA class at 9:00!",
+  "line": "Ma'am, your YN501MA class begins at 9:00.",
   "daily": false,
   "date": "2026-12-15",
   "hindi": false,
@@ -133,7 +133,7 @@
   "key": "cls-1215-26-fn201ma",
   "time": "12:20",
   "title": "12:30 26-FN201MA",
-  "line": "26-FN201MA class at 12:30!",
+  "line": "Ma'am, your 26-FN201MA class begins at 12:30.",
   "daily": false,
   "date": "2026-12-15",
   "hindi": false,
