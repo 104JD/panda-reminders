@@ -80,26 +80,6 @@
   "tell": true
  },
  {
-  "key": "cls-1215-yn501ma",
-  "time": "08:50",
-  "title": "9:00 YN501MA · Room 405",
-  "line": "Ma'am, your YN501MA class begins at 9:00 in Room 405.",
-  "daily": false,
-  "date": "2026-12-15",
-  "hindi": false,
-  "tell": true
- },
- {
-  "key": "cls-1215-26-fn201ma",
-  "time": "12:20",
-  "title": "12:30 26-FN201MA · Room 503",
-  "line": "Ma'am, your 26-FN201MA class begins at 12:30 in Room 503.",
-  "daily": false,
-  "date": "2026-12-15",
-  "hindi": false,
-  "tell": true
- },
- {
   "key": "cls-1216-an201ep",
   "time": "08:50",
   "title": "9:00 AN201EP",
@@ -126,6 +106,36 @@
   "line": "Ma'am, your YN502MA class begins at 12:30.",
   "daily": false,
   "date": "2026-12-16",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1217-26-fn201ma",
+  "time": "12:20",
+  "title": "12:30 26-FN201MA",
+  "line": "Ma'am, your 26-FN201MA class begins at 12:30.",
+  "daily": false,
+  "date": "2026-12-17",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1217-an201ep",
+  "time": "16:00",
+  "title": "4:10 AN201EP",
+  "line": "Ma'am, your AN201EP class begins at 4:10.",
+  "daily": false,
+  "date": "2026-12-17",
+  "hindi": false,
+  "tell": true
+ },
+ {
+  "key": "cls-1217-an201ea",
+  "time": "17:50",
+  "title": "6:00 AN201EA",
+  "line": "Ma'am, your AN201EA class begins at 6:00.",
+  "daily": false,
+  "date": "2026-12-17",
   "hindi": false,
   "tell": true
  }
